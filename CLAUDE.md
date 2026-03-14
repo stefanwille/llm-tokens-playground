@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Next.js 15 application demonstrating LLM tokenization using the `gpt-tokenizer` library. The app provides an interactive UI where users can input text and see how it's tokenized using the o200k_base encoding, visualizing the token-to-text mapping.
+This is a Next.js 16 application demonstrating LLM tokenization using the `gpt-tokenizer` library. The app provides an interactive UI where users can input text and see how it's tokenized using the o200k_base encoding, visualizing the token-to-text mapping.
 
 ## Architecture
 
-- **Next.js 15 App Router**: Uses the new App Router architecture with `src/app/` as the root
+- **Next.js 16 App Router**: Uses the App Router architecture with `src/app/` as the root
 - **Client Components**: Main functionality in `HomeComponent.tsx` (src/app/HomeComponent.tsx:1) uses "use client" directive for interactivity
 - **UI Components**: shadcn/ui components in `src/components/ui/` (Table, Input)
 - **Tokenization**: `gpt-tokenizer` library with o200k_base encoding imported from `gpt-tokenizer/encoding/o200k_base`, initialized as a module-level singleton (src/app/HomeComponent.tsx:19)
@@ -18,8 +18,8 @@ This is a Next.js 15 application demonstrating LLM tokenization using the `gpt-t
 
 Development:
 ```bash
-pnpm dev          # Start dev server with Turbopack
-pnpm build        # Production build with Turbopack
+pnpm dev          # Start dev server (Turbopack is default in v16)
+pnpm build        # Production build (Turbopack is default in v16)
 pnpm start        # Start production server
 ```
 
@@ -31,7 +31,7 @@ pnpm format       # Format code with Biome
 
 ## Technology Stack
 
-- Next.js 15.5.4 with React 19.1.0
+- Next.js 16.1.6 with React 19.2.4
 - TypeScript 5
 - Tailwind CSS 4
 - Biome (linting/formatting)
