@@ -31,7 +31,8 @@ pnpm format       # Format code with Biome
 
 ## Technology Stack
 
-- Next.js 16.1.6 with React 19.2.4
+- Node.js 26.15.1 (pinned in `mise.toml`, `engines` in package.json)
+- Next.js 16.5.3 with React 19.3.1
 - TypeScript 5
 - Tailwind CSS 4
 - Biome (linting/formatting)
@@ -47,7 +48,8 @@ pnpm format       # Format code with Biome
 - `src/components/theme-provider.tsx` - Theme context and management
 - `src/components/theme-toggle.tsx` - Theme toggle button
 - `src/components/ui/` - shadcn/ui components (table, input)
-- `src/components/Code.tsx` - Custom code display component
+- `src/app/Code.tsx` - Custom code display component
+- `src/app/TokensTable.tsx` - Table mapping token ids to token text
 - `src/lib/utils.ts` - Utility functions (cn helper)
 
 ## Dark Mode Implementation
