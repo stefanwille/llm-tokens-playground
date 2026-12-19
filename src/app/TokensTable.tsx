@@ -25,7 +25,7 @@ export function TokensTable({ tokenIDs, tokenStrings }: TokensTableProps) {
       </TableHeader>
       <TableBody>
         {tokenIDs.map((token, index) => (
-          <TableRow key={`${index - token}`}>
+          <TableRow key={`${index}-${token}`}>
             <TableCell className="text-right">{index}</TableCell>
             <TableCell className="text-right">{tokenIDs[index]}</TableCell>
             <TableCell>{tokenStrings[index]}</TableCell>

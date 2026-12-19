@@ -47,7 +47,8 @@ pnpm format       # Format code with Biome
 - `src/components/theme-provider.tsx` - Theme context and management
 - `src/components/theme-toggle.tsx` - Theme toggle button
 - `src/components/ui/` - shadcn/ui components (table, input)
-- `src/components/Code.tsx` - Custom code display component
+- `src/app/Code.tsx` - Custom code display component
+- `src/app/TokensTable.tsx` - Table mapping token ids to token text
 - `src/lib/utils.ts` - Utility functions (cn helper)
 
 ## Dark Mode Implementation
