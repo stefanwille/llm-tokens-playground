@@ -32,7 +32,7 @@ pnpm format       # Format code with Biome
 ## Technology Stack
 
 - Node.js 26.15.1 (pinned in `mise.toml`, `engines` in package.json)
-- Next.js 16.1.6 with React 19.2.4
+- Next.js 16.5.3 with React 19.3.1
 - TypeScript 5
 - Tailwind CSS 4
 - Biome (linting/formatting)
