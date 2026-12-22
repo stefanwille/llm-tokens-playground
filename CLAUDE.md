@@ -27,6 +27,8 @@ Code quality:
 ```bash
 pnpm lint         # Run Biome linter/checker
 pnpm format       # Format code with Biome
+pnpm typecheck    # Run the TypeScript compiler without emitting files
+pnpm test         # Run the smoke test (needs pnpm build first)
 ```
 
 ## Technology Stack
@@ -69,7 +71,9 @@ pnpm format       # Format code with Biome
 
 ## Testing
 
-No test framework currently configured. Add vitest or jest if tests are needed.
+`pnpm test` runs `test/smoke.test.ts` with Node's built-in test runner. It checks the tokenizer and the server-rendered home page against the production build, so run `pnpm build` first.
+
+CI (`.github/workflows/ci.yml`) runs lint, build, typecheck and the smoke test on every pull request and on pushes to `main`.
 
 ## Biome Configuration
 
