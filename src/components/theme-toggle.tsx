@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
+import { useEffect, useState } from "react";
 import { useTheme } from "./theme-provider";
 
 export function ThemeToggle() {
@@ -14,9 +14,7 @@ export function ThemeToggle() {
 
   // Prevent SSR rendering to avoid hydration mismatch
   if (!mounted) {
-    return (
-      <div className="rounded-md p-2 w-9 h-9" aria-hidden="true" />
-    );
+    return <div className="rounded-md p-2 w-9 h-9" aria-hidden="true" />;
   }
 
   return (
